@@ -1,0 +1,6 @@
+# Método Simpson
+El método de Simpson es una técnica numérica utilizada para aproximar el valor de una integral definida. Se basa en dividir el área bajo una curva en segmentos pequeños y utiliza polinomios de segundo grado para aproximar cada uno de estos segmentos. La fórmula básica del método de Simpson para aproximar la integral de una función f(x) en el intervalo [a, b] con n subintervalos es:
+
+![image](https://github.com/Camello15/Consulta-PF---Camilo-Velepucha/assets/116181666/9bead5fc-bf9d-4b39-8616-8b8b653eaa27)
+donde h es la longitud de cada subintervalo y Xi son los puntos de evaluación dentro de cada subintervalo.
+Curiosidad: El método de Simpson lleva el nombre del matemático británico Thomas Simpson, quien lo introdujo a mediados del siglo XVIII. Simpson fue un matemático autodidacta y también se le atribuye la regla de Simpson 1/3, una versión específica del método de Simpson para el caso en que el número de subintervalos es par. Este método es especialmente útil para funciones suaves y bien comportadas, proporcionando aproximaciones más precisas en comparación con métodos más simples, como la regla del trapecio.
